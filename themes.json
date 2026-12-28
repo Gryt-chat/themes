@@ -84,8 +84,8 @@
    "received": "#f6f3fb",
    "background": {
     "kind": "gradient",
-    "from": "#9398a6",
-    "to": "#9a95a8"
+    "from": "#c4c9d9",
+    "to": "#bbb9c9"
    }
   },
   "dark": {
@@ -119,8 +119,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#b2e1e9",
-    "to": "#c6ebe9"
+    "from": "#bbeaf2",
+    "to": "#d5f0f0"
    }
   },
   "dark": {
@@ -134,8 +134,8 @@
    "received": "#22315f",
    "background": {
     "kind": "gradient",
-    "from": "#091732",
-    "to": "#122445"
+    "from": "#000e34",
+    "to": "#0f214d"
    }
   }
  },
@@ -294,8 +294,8 @@
    "received": "#ece7da",
    "background": {
     "kind": "gradient",
-    "from": "#f6ebdf",
-    "to": "#ede5dc"
+    "from": "#f4ebe3",
+    "to": "#f2e9e2"
    }
   },
   "dark": {
@@ -309,8 +309,8 @@
    "received": "#2b2d34",
    "background": {
     "kind": "gradient",
-    "from": "#0a111e",
-    "to": "#0a1220"
+    "from": "#030c20",
+    "to": "#030c20"
    }
   }
  },
@@ -399,8 +399,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#8a9f75",
-    "to": "#8a9e76"
+    "from": "#c4d2b2",
+    "to": "#c4d2b2"
    }
   },
   "dark": {
@@ -472,8 +472,8 @@
    "received": "#fff7ee",
    "background": {
     "kind": "gradient",
-    "from": "#ec9887",
-    "to": "#d3837d"
+    "from": "#f3a190",
+    "to": "#da7e6f"
    }
   },
   "dark": {
@@ -488,8 +488,8 @@
    "received": "#3a2447",
    "background": {
     "kind": "gradient",
-    "from": "#05071f",
-    "to": "#0d0921"
+    "from": "#06062a",
+    "to": "#261a39"
    }
   }
  },
@@ -998,8 +998,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#7cdedd",
-    "to": "#7ddfdd"
+    "from": "#7ce7e4",
+    "to": "#80e7df"
    }
   },
   "dark": {
@@ -1013,8 +1013,8 @@
    "received": "#0e4a4e",
    "background": {
     "kind": "gradient",
-    "from": "#012225",
-    "to": "#012528"
+    "from": "#042526",
+    "to": "#082827"
    }
   }
  },
@@ -1383,8 +1383,8 @@
    "received": "#fffaf0",
    "background": {
     "kind": "gradient",
-    "from": "#d3a257",
-    "to": "#b69162"
+    "from": "#e4b360",
+    "to": "#c99b53"
    }
   },
   "dark": {
@@ -1398,8 +1398,8 @@
    "received": "#1d3a40",
    "background": {
     "kind": "gradient",
-    "from": "#0e1b1d",
-    "to": "#10191a"
+    "from": "#0c1f20",
+    "to": "#12201e"
    }
   }
  },
@@ -1488,8 +1488,8 @@
    "received": "#fffaf0",
    "background": {
     "kind": "gradient",
-    "from": "#a1a19a",
-    "to": "#bdb3a2"
+    "from": "#fbebd2",
+    "to": "#fcecd3"
    }
   },
   "dark": {
@@ -1663,8 +1663,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#edecec",
-    "to": "#dedede"
+    "from": "#e9e9ea",
+    "to": "#dcdbdc"
    }
   },
   "dark": {
@@ -1678,8 +1678,8 @@
    "received": "#262626",
    "background": {
     "kind": "gradient",
-    "from": "#020202",
-    "to": "#080807"
+    "from": "#070706",
+    "to": "#0e0e0e"
    }
   }
  },
@@ -1838,8 +1838,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#e3e6e1",
-    "to": "#d6dcd0"
+    "from": "#e6e7e3",
+    "to": "#e8eae5"
    }
   },
   "dark": {
@@ -1853,8 +1853,8 @@
    "received": "#262d3a",
    "background": {
     "kind": "gradient",
-    "from": "#151b1f",
-    "to": "#20292b"
+    "from": "#161d23",
+    "to": "#182025"
    }
   }
  },
@@ -1978,8 +1978,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#b2dbdb",
-    "to": "#e8effb"
+    "from": "#beebe3",
+    "to": "#e6eef8"
    }
   },
   "dark": {
@@ -1993,8 +1993,8 @@
    "received": "#1a2546",
    "background": {
     "kind": "gradient",
-    "from": "#06141d",
-    "to": "#131d31"
+    "from": "#062829",
+    "to": "#10192e"
    }
   }
  },
@@ -2083,8 +2083,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#b2a6fb",
-    "to": "#b1a5fb"
+    "from": "#f2f0fd",
+    "to": "#f2f0fd"
    }
   },
   "dark": {
@@ -2678,8 +2678,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#e8f9fa",
-    "to": "#bbecf0"
+    "from": "#e5f9fc",
+    "to": "#e1f8fc"
    }
   },
   "dark": {
@@ -2693,8 +2693,8 @@
    "received": "#0c3644",
    "background": {
     "kind": "gradient",
-    "from": "#022e37",
-    "to": "#00151d"
+    "from": "#011e26",
+    "to": "#00161f"
    }
   }
  },
@@ -2853,8 +2853,8 @@
    "received": "#ffffff",
    "background": {
     "kind": "gradient",
-    "from": "#d3dffc",
-    "to": "#e8edfc"
+    "from": "#e2e9fd",
+    "to": "#e6edfd"
    }
   },
   "dark": {
@@ -2868,8 +2868,8 @@
    "received": "#232a45",
    "background": {
     "kind": "gradient",
-    "from": "#0c0e1b",
-    "to": "#1c2031"
+    "from": "#0d0f1b",
+    "to": "#121421"
    }
   }
  },
@@ -2888,8 +2888,8 @@
    "received": "#fefefe",
    "background": {
     "kind": "gradient",
-    "from": "#f6f4e9",
-    "to": "#f5f3e8"
+    "from": "#f5f3e9",
+    "to": "#ebe9d9"
    }
   },
   "dark": {
@@ -2903,8 +2903,8 @@
    "received": "#2a2e26",
    "background": {
     "kind": "gradient",
-    "from": "#0c100a",
-    "to": "#0c100a"
+    "from": "#151811",
+    "to": "#1b1e15"
    }
   }
  },
@@ -3043,8 +3043,8 @@
    "received": "#2c251f",
    "background": {
     "kind": "gradient",
-    "from": "#2e3f39",
-    "to": "#413c37"
+    "from": "#060f0e",
+    "to": "#161514"
    }
   }
  },
@@ -3098,8 +3098,8 @@
    "received": "#fffefd",
    "background": {
     "kind": "gradient",
-    "from": "#f9ebd8",
-    "to": "#f8ead7"
+    "from": "#f8e8d5",
+    "to": "#e4d3be"
    }
   },
   "dark": {
@@ -3113,8 +3113,8 @@
    "received": "#263127",
    "background": {
     "kind": "gradient",
-    "from": "#0b160b",
-    "to": "#0a140c"
+    "from": "#081109",
+    "to": "#0e1309"
    }
   }
  },
@@ -3133,8 +3133,8 @@
    "received": "#fdfcfd",
    "background": {
     "kind": "gradient",
-    "from": "#e1ccda",
-    "to": "#e0cbd9"
+    "from": "#d5c0de",
+    "to": "#d4b9d3"
    }
   },
   "dark": {
@@ -3148,8 +3148,8 @@
    "received": "#3a2842",
    "background": {
     "kind": "gradient",
-    "from": "#1d0e24",
-    "to": "#1d0e24"
+    "from": "#190b1f",
+    "to": "#200f22"
    }
   }
  },
@@ -3203,8 +3203,8 @@
    "received": "#fffefc",
    "background": {
     "kind": "gradient",
-    "from": "#fef0d5",
-    "to": "#fef0d4"
+    "from": "#fdf1d9",
+    "to": "#e4d8a1"
    }
   },
   "dark": {
@@ -3218,8 +3218,8 @@
    "received": "#403c25",
    "background": {
     "kind": "gradient",
-    "from": "#201f11",
-    "to": "#2f2b17"
+    "from": "#1b1c0f",
+    "to": "#2d2c13"
    }
   }
  },
