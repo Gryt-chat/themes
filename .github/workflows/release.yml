@@ -1,0 +1,35 @@
+name: Release themes
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build, sign and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          THEMES_KEY: ${{ secrets.THEMES_KEY }}
+        run: |
+          set -euo pipefail
+          tags="$(gh release list --limit 200 --json tagName --jq '.[].tagName')"
+          previous=""
+          # Without the previous index the numbering would start over, and every app refuses a lower number.
+          if grep -qx index <<< "$tags"; then
+            previous=previous
+            gh release download index --dir previous
+          fi
+          node build.mjs $previous
+          for dir in dist/art-*; do
+            [ -d "$dir" ] || continue
+            tag="$(basename "$dir")"
+            gh release create "$tag" --title "$tag" --notes "Theme pictures" --latest=false
+            find "$dir" -type f -print0 | xargs -0 -n 50 gh release upload "$tag"
+          done
+          [ -n "$previous" ] || gh release create index --title index --notes "The signed list of themes"
+          gh release upload index dist/index/index.json dist/index/index.json.sig --clobber
