@@ -24,7 +24,7 @@ jobs:
             previous=previous
             gh release download index --dir previous
           fi
-          node build.mjs $previous
+          node scripts/build.mjs $previous
           for dir in dist/art-*; do
             [ -d "$dir" ] || continue
             tag="$(basename "$dir")"

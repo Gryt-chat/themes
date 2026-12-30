@@ -1,4 +1,4 @@
-// Writes dist/<release>/<file> for every picture, and the signed index. Usage: THEMES_KEY="$(cat key.pem)" node build.mjs [folder with the previous index]
+// Writes dist/<release>/<file> for every picture, and the signed index. Usage, from the repository root: THEMES_KEY="$(cat key.pem)" node scripts/build.mjs [folder with the previous index]
 import { execFileSync } from "node:child_process";
 import { createHash, createPrivateKey, createPublicKey, sign, verify } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
