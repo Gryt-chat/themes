@@ -1,4 +1,4 @@
-// Makes the two signing keys. Usage: node keygen.mjs [folder]
+// Makes the two signing keys. Usage: node scripts/keygen.mjs [folder]
 import { generateKeyPairSync } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";

@@ -19,7 +19,7 @@ The painted chat themes in [Gryt](https://gryt.chat). The apps carry the preview
 
 ## Add a theme
 
-`./prepare.sh <folder>` makes the four files from two PNGs (it needs ImageMagick). Add them and an entry in `themes.json`. An id is never reused or renamed, because chats store it. Then run the **Release themes** workflow. It names every file by its sha256, uploads the new ones to a release of their own, and signs a new `index.json`.
+`./scripts/prepare.sh <folder>` makes the four files from two PNGs (it needs ImageMagick). Add them and an entry in `themes.json`. An id is never reused or renamed, because chats store it. Then run the **Release themes** workflow. It names every file by its sha256, uploads the new ones to a release of their own, and signs a new `index.json`.
 
 To replace a picture, change the file. To withdraw one, remove its theme and add the old sha256 to `withdrawn.json`.
 
@@ -27,10 +27,10 @@ To replace a picture, change the file. To withdraw one, remove its theme and add
 
 ```sh
 git add pictures previews
-THEMES_KEY="$(cat path/to/key.pem)" node build.mjs
+THEMES_KEY="$(cat path/to/key.pem)" node scripts/build.mjs
 ```
 
-The files land in `dist/`. `node keygen.mjs <folder>` makes a new pair of keys, whose public halves go in the app.
+The files land in `dist/`. `node scripts/keygen.mjs <folder>` makes a new pair of keys, whose public halves go in the app.
 
 ## Licence
 
