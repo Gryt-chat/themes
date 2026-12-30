@@ -1,12 +1,16 @@
-// Writes dist/<release>/<file> for every picture, and the signed index. Usage: THEMES_KEY="$(cat key.pem)" node build.mjs [folder with the previous index]
+// Writes dist/<release>/<file> for every picture and language, and the signed index.
+// Usage: THEMES_KEY="$(cat key.pem)" LANG_DIR=<grytrs>/crates/gryt-core/lang node build.mjs [folder with the previous index]
 import { execFileSync } from "node:child_process";
 import { createHash, createPrivateKey, createPublicKey, sign, verify } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { pack } from "./pack.mjs";
 
 const CONTEXT = Buffer.from("gryt themes index v1\n");
 const PICTURE_MAX = 2 * 1024 * 1024;
 const SIDE_MAX = 4096;
+const LANGUAGE_MAX = 4 * 1024 * 1024;
+const HOST = "https://github.com/Gryt-chat/themes/releases/download";
 const INDEX_MAX = 1024 * 1024;
 
 const stop = (why) => { console.error(why); process.exit(1); };
@@ -73,7 +77,25 @@ const themes = JSON.parse(readFileSync("themes.json", "utf8")).map((t) => {
 });
 if (fresh > 1000) stop("a release holds 1000 files");
 
-const body = Buffer.from(JSON.stringify({ format: 1, seq, themes, withdrawn }) + "\n");
+const languages = [];
+for (const { code, name } of JSON.parse(readFileSync("languages.json", "utf8"))) {
+  if (!process.env.LANG_DIR) stop("LANG_DIR needs the folder with the .po files");
+  const last = previous.languages?.find((l) => l.code === code);
+  const answer = last && (await fetch(`${HOST}/${last.at}`));
+  if (answer && !answer.ok) stop(`the previous ${code} answered ${answer.status}`);
+  const bytes = Buffer.from(pack(readFileSync(join(process.env.LANG_DIR, `${code}.po`), "utf8"), answer ? await answer.text() : ""));
+  const sha256 = createHash("sha256").update(bytes).digest("hex");
+  if (!/^[A-Za-z0-9-]{2,16}$/.test(code) || bytes.length > LANGUAGE_MAX || withdrawn.includes(sha256)) stop(`${code} can't go out`);
+  const at = last?.sha256 === sha256 ? last.at : `lang-${seq}/${sha256}.po`;
+  if (at !== last?.at) {
+    mkdirSync(`dist/lang-${seq}`, { recursive: true });
+    writeFileSync(join("dist", at), bytes);
+    console.log(`${name}: ${bytes.length} bytes`);
+  }
+  languages.push({ code, name, sha256, size: bytes.length, at });
+}
+
+const body = Buffer.from(JSON.stringify({ format: 1, seq, themes, languages, withdrawn }) + "\n");
 if (body.length > INDEX_MAX) stop("the index is over 1 MB");
 writeFileSync("dist/index/index.json", body);
 writeFileSync("dist/index/index.json.sig", sign(null, Buffer.concat([CONTEXT, body]), key).toString("base64") + "\n");

@@ -8,6 +8,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # The languages are written next to the app's own text.
+      - uses: actions/checkout@v4
+        with:
+          repository: Gryt-chat/grytrs
+          path: app
+          sparse-checkout: crates/gryt-core/lang
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -15,6 +21,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           THEMES_KEY: ${{ secrets.THEMES_KEY }}
+          LANG_DIR: app/crates/gryt-core/lang
         run: |
           set -euo pipefail
           tags="$(gh release list --limit 200 --json tagName --jq '.[].tagName')"
@@ -24,11 +31,12 @@ jobs:
             previous=previous
             gh release download index --dir previous
           fi
+          node --test
           node build.mjs $previous
-          for dir in dist/art-*; do
+          for dir in dist/art-* dist/lang-*; do
             [ -d "$dir" ] || continue
             tag="$(basename "$dir")"
-            gh release create "$tag" --title "$tag" --notes "Theme pictures" --latest=false
+            gh release create "$tag" --title "$tag" --notes "Theme pictures or languages" --latest=false
             find "$dir" -type f -print0 | xargs -0 -n 50 gh release upload "$tag"
           done
           [ -n "$previous" ] || gh release create index --title index --notes "The signed list of themes"
