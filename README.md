@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > **These pictures are AI-generated.**
 >
-> They were made with Astra 6.3 Medium from prompts we wrote, and every picture came from the model. [`prompts/`](prompts/) has every prompt and the whole story of how they were made.
+> They were made with Astra 6.3 Medium from prompts we wrote with Claude, and every picture came from the model. [`prompts/`](prompts/) has every prompt and the whole story of how they were made.
 >
 > We're working with an artist to replace every one of them with hand-drawn art. Using AI for now let the painted themes ship sooner, and we'll swap in the artist's pictures as they're finished.
 >

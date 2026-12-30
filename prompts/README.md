@@ -1,6 +1,6 @@
 # How the themes were made
 
-All 100 pictures came out of one chat with Astra 6.3 Medium. We wrote the prompts first, sent them in two files, and then said "next" until every theme had a day and a night picture. No pictures went in as a reference, apart from the redos and the record sleeves below.
+All 100 pictures came out of one chat with Astra 6.3 Medium. We wrote the prompts first with Claude, an AI assistant, sent them in two files, and then said "next" until every theme had a day and a night picture. No pictures went in as a reference, apart from the redos and the record sleeves below.
 
 - [`01-45.md`](01-45.md) has the prompts for themes 1 to 45.
 - [`46-100.md`](46-100.md) has the prompts for themes 46 to 100. 46 to 83 are based on Gryt's own app themes and use their colours.
@@ -33,4 +33,4 @@ Then we asked it to compare every picture with its prompt, and made 25 themes ag
 
 ## Who did what
 
-We wrote the prompts and picked which pictures to keep. The model painted every picture. We didn't edit any of them. We only turned them into WebP at two sizes, and chose each theme's bubble and background colours in `themes.json` to go with its picture.
+We wrote the prompts with Claude's help and picked which pictures to keep. The model painted every picture. We didn't edit any of them. We only turned them into WebP at two sizes, and chose each theme's bubble and background colours in `themes.json` to go with its picture.
